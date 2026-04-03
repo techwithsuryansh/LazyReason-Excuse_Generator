@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>LazyReason</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=DM+Mono:ital,wght@0,400;0,500;1,400&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="css/reset.css" />
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+  <div class="noise"></div>
+
+  <header>
+    <div class="logo">LAZY<span>REASON</span></div>
+    <p class="tagline">// blame everything but yourself</p>
+  </header>
+
+  <main>
+    <section class="scenarios">
+      <p class="section-label">— pick your crime</p>
+      <div class="scenario-grid" id="scenarioGrid"></div>
+    </section>
+
+    <section class="action">
+      <button class="gen-btn" id="genBtn" disabled>
+        <span class="btn-text">Generate Excuse</span>
+        <span class="btn-arrow">→</span>
+      </button>
+    </section>
+
+    <section class="result" id="resultSection">
+      <div class="result-card" id="resultCard">
+        <div class="result-header">
+          <span class="result-label">YOUR EXCUSE</span>
+          <button class="copy-btn" id="copyBtn" title="Copy to clipboard">[ copy ]</button>
+        </div>
+        <p class="result-text" id="resultText"></p>
+        <div class="result-footer">
+          <span class="scenario-tag" id="scenarioTag"></span>
+        </div>
+      </div>
+    </section>
+
+    <div class="history-wrapper">
+      <div class="history-header" id="historyHeader" style="display:none;">
+        <p class="section-label">— recent excuses</p>
+        <button class="clear-btn" id="clearBtn">[ clear ]</button>
+      </div>
+      <ul class="history-list" id="historyList"></ul>
+    </div>
+  </main>
+
+  <footer>
+    <p>powered by groq ai &nbsp;·&nbsp; not responsible for consequences</p>
+  </footer>
+
+  <script src="js/scenarios.js"></script>
+  <script src="js/api.js"></script>
+  <script src="js/history.js"></script>
+  <script src="js/app.js"></script>
+</body>
+
+
+</html>
